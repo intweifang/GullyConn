@@ -1,7 +1,15 @@
-# Flow-Path Reuse and Dependency-Preserving Tiling for Sediment Connectivity Computation over Large DEMs
+# GullyConn
+
+**Flow-Path Reuse and Dependency-Preserving Tiling for Sediment Connectivity Computation over Large DEMs**
 
 Analysis code, experiment scripts and compact evidence for the revised manuscript
 (Remote Sensing, remotesensing-4769718).
+
+Repository: <https://github.com/intweifang/GullyConn>
+
+```bash
+git clone git@github.com:intweifang/GullyConn.git
+```
 
 The repository contains the full-domain and tiled IC implementations, the
 multi-resolution application pipeline, the paired timing and memory benchmarks,
